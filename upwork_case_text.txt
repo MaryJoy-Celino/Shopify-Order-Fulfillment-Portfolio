@@ -1,0 +1,12 @@
+SHOPIFY ORDER PROCESSING AND FULFILLMENT COORDINATION WORKFLOW
+
+Project Description:
+I managed a Shopify order processing and fulfillment coordination workflow for an e-commerce business. This project involved reviewing Shopify orders, checking order details, confirming payment status, coordinating fulfillment with the internal team, updating the customer through WhatsApp, checking inventory availability, reviewing product listings, checking sales invoice details, and tracking the workflow in Trello.
+
+My role focused on accuracy, clear communication, and smooth order movement from Shopify to fulfillment. I helped ensure that order details, quantities, payment status, product availability, delivery clearance, customer updates, and sales documentation were handled properly.
+
+Tools Used:
+Shopify, WhatsApp, Gmail, QuickBooks, Trello
+
+Skills:
+Shopify Admin, E-commerce Management, Order Processing, Fulfillment Coordination, Customer Support, Inventory Checking, Product Listing, QuickBooks, Trello, Administrative Support
